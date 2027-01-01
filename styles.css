@@ -200,6 +200,31 @@ a { color: inherit; }
   color: #8492a1;
 }
 
+/* 링크 준비 중(예약 링크 미발급) 카드 */
+.cta-soon {
+  height: auto;
+  min-height: 52px;
+  padding: 10px 12px;
+  background: #f3f6f9;
+  border: 1.5px dashed #c9a659;
+  box-shadow: none;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+  word-break: keep-all;
+  cursor: default;
+}
+.cta-soon:active { transform: none; box-shadow: none; }
+
+.notice-line {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 10.5px;
+  line-height: 1.5;
+  color: #7a8897;
+  word-break: keep-all;
+}
+
 /* ── 채널 이동 ────────────────────────── */
 .socials { margin-top: 22px; }
 
