@@ -21,9 +21,11 @@
     if (x.alt) rows.push("<div><dt>" + esc(rl.alt || "참고") + "</dt><dd>" + esc(x.alt) + "</dd></div>");
 
     var hasUrl = !!(x.url && String(x.url).trim());
+    // cta 문구 끝에 이미 화살표(→)가 있으면 SVG 화살표를 중복으로 붙이지 않습니다.
+    var ctaArrow = /→\s*$/.test(String(x.cta || "")) ? "" : arrow;
     var cta = hasUrl
       ? '<a class="cta" href="' + esc(x.url) + '" target="_blank" rel="noopener sponsored nofollow" aria-label="' + esc(x.ep + " " + x.title + " — " + x.cta + " (새 창)") + '">' +
-          "<span>" + esc(x.cta) + "</span>" + arrow +
+          "<span>" + esc(x.cta) + "</span>" + ctaArrow +
         "</a>"
       : '<span class="cta cta-soon" role="status">' +
           "<span>" + esc(x.cta) + "</span>" +
